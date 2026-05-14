@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  >
+
+  <title>Anonymous Vibe</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- FONT -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap"
+    rel="stylesheet"
+  >
+
+</head>
+
+<body>
+
+  <!-- =========================
+  PARTICLES
+  ========================== -->
+
+  <div class="particles"></div>
+
+  <!-- =========================
+  PANEL
+  ========================== -->
+
+  <div class="anonymousPanel">
+
+    <div class="glassCard">
+
+      <div class="panelTop">
+
+        <h2>anonymous vibe</h2>
+
+        <div class="onlineDot"></div>
+
+      </div>
+
+      <!-- MESSAGE -->
+      <textarea
+        id="messageInput"
+        placeholder="1 kata untuk kamu..."
+      ></textarea>
+
+      <!-- MOOD -->
+      <div class="moods">
+
+        <button
+          class="mood active"
+          data-mood="lateNight"
+        >
+          🌌 late night
+        </button>
+
+        <button
+          class="mood"
+          data-mood="sad"
+        >
+          🖤 sad
+        </button>
+
+        <button
+          class="mood"
+          data-mood="happy"
+        >
+          ✨ happy
+        </button>
+
+        <button
+          class="mood"
+          data-mood="romantic"
+        >
+          💌 romantic
+        </button>
+
+        <button
+          class="mood"
+          data-mood="mysterious"
+        >
+          🌒 mysterious
+        </button>
+
+      </div>
+
+      <!-- MUSIC -->
+      <input
+        type="text"
+        id="musicLink"
+        placeholder="tempel spotify / youtube / apple music..."
+      >
+
+      <!-- EMOJI -->
+      <div class="emojiBar">
+
+        <span class="emoji">😭</span>
+        <span class="emoji">🖤</span>
+        <span class="emoji">💌</span>
+        <span class="emoji">😶</span>
+        <span class="emoji">✨</span>
+        <span class="emoji">🥀</span>
+
+      </div>
+
+      <!-- SEND -->
+      <button id="sendMessage">
+
+        send anonymous vibe
+
+      </button>
+
+    </div>
+
+  </div>
+
+  <!-- =========================
+  CHAT AREA
+  ========================== -->
+
+  <div
+    class="chatContainer"
+    id="chatContainer"
+  ></div>
+
+  <!-- =========================
+  MUSIC PLAYER
+  ========================== -->
+
+  <div class="musicPlayer">
+
+    <div class="musicGlow"></div>
+
+    <img
+      src="https://i.imgur.com/8Km9tLL.jpg"
+      id="albumCover"
+    >
+
+    <div class="musicInfo">
+
+      <h3 id="songTitle">
+        lagu yang ngingetin aku ke kamu
+      </h3>
+
+      <p id="artistName">
+        anonymous sender
+      </p>
+
+    </div>
+
+  </div>
+
+  <!-- FLOATING EMOJI -->
+  <div id="floatingEmojiContainer"></div>
+
+  <!-- JAVASCRIPT -->
+  <script src="script.js"></script>
+
+</body>
+</html>

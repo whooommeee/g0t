@@ -1,0 +1,544 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  overflow:hidden;
+
+  font-family:'Poppins', sans-serif;
+
+  background:
+    linear-gradient(
+      180deg,
+      #050510,
+      #0f1727
+    );
+
+  color:white;
+
+  height:100vh;
+}
+
+/* =========================
+PARTICLES
+========================= */
+
+.particles::before{
+
+  content:"";
+
+  position:fixed;
+
+  inset:0;
+
+  background-image:
+    radial-gradient(
+      rgba(255,255,255,0.08) 1px,
+      transparent 1px
+    );
+
+  background-size:40px 40px;
+
+  animation:moveParticles 25s linear infinite;
+
+  pointer-events:none;
+
+}
+
+/* =========================
+PANEL
+========================= */
+
+.anonymousPanel{
+
+  position:absolute;
+
+  inset:0;
+
+  display:flex;
+
+  justify-content:center;
+
+  align-items:center;
+
+}
+
+.glassCard{
+
+  width:380px;
+
+  padding:24px;
+
+  border-radius:32px;
+
+  background:rgba(255,255,255,0.06);
+
+  backdrop-filter:blur(25px);
+
+  border:1px solid rgba(255,255,255,0.08);
+
+  box-shadow:
+    0 0 50px rgba(130,90,255,0.15);
+
+  animation:fadeUp 1s ease;
+
+}
+
+.panelTop{
+
+  display:flex;
+
+  justify-content:space-between;
+
+  align-items:center;
+
+  margin-bottom:20px;
+
+}
+
+.panelTop h2{
+
+  font-size:24px;
+
+  text-transform:lowercase;
+
+}
+
+.onlineDot{
+
+  width:10px;
+  height:10px;
+
+  border-radius:50%;
+
+  background:#57ff8f;
+
+  box-shadow:
+    0 0 20px #57ff8f;
+
+}
+
+/* =========================
+TEXTAREA
+========================= */
+
+#messageInput{
+
+  width:100%;
+
+  height:120px;
+
+  resize:none;
+
+  border:none;
+  outline:none;
+
+  border-radius:24px;
+
+  padding:18px;
+
+  background:rgba(255,255,255,0.05);
+
+  color:white;
+
+  font-size:15px;
+
+  margin-bottom:18px;
+
+}
+
+/* =========================
+MOODS
+========================= */
+
+.moods{
+
+  display:flex;
+
+  flex-wrap:wrap;
+
+  gap:10px;
+
+  margin-bottom:18px;
+
+}
+
+.mood{
+
+  border:none;
+
+  padding:10px 14px;
+
+  border-radius:999px;
+
+  background:rgba(255,255,255,0.06);
+
+  color:white;
+
+  cursor:pointer;
+
+  transition:0.3s;
+
+}
+
+.mood:hover,
+.mood.active{
+
+  transform:translateY(-2px);
+
+  background:#ffffff20;
+
+  box-shadow:
+    0 0 20px rgba(255,255,255,0.1);
+
+}
+
+/* =========================
+INPUT MUSIC
+========================= */
+
+#musicLink{
+
+  width:100%;
+
+  padding:15px;
+
+  border:none;
+  outline:none;
+
+  border-radius:20px;
+
+  background:rgba(255,255,255,0.05);
+
+  color:white;
+
+  margin-bottom:18px;
+
+}
+
+/* =========================
+EMOJI BAR
+========================= */
+
+.emojiBar{
+
+  display:flex;
+
+  gap:14px;
+
+  margin-bottom:20px;
+
+}
+
+.emoji{
+
+  font-size:28px;
+
+  cursor:pointer;
+
+  transition:0.25s;
+
+}
+
+.emoji:hover{
+
+  transform:scale(1.25);
+
+}
+
+/* =========================
+BUTTON
+========================= */
+
+#sendMessage{
+
+  width:100%;
+
+  border:none;
+
+  padding:16px;
+
+  border-radius:22px;
+
+  cursor:pointer;
+
+  background:
+    linear-gradient(
+      135deg,
+      #7f5cff,
+      #ff4fd8
+    );
+
+  color:white;
+
+  font-size:15px;
+
+  transition:0.3s;
+
+  box-shadow:
+    0 0 30px rgba(145,95,255,0.4);
+
+}
+
+#sendMessage:hover{
+
+  transform:translateY(-2px);
+
+}
+
+/* =========================
+CHAT
+========================= */
+
+.chatContainer{
+
+  position:fixed;
+
+  left:20px;
+
+  bottom:20px;
+
+  width:400px;
+
+  max-height:70vh;
+
+  overflow-y:auto;
+
+  display:flex;
+
+  flex-direction:column;
+
+  gap:18px;
+
+}
+
+.messageBubble{
+
+  padding:18px;
+
+  border-radius:28px;
+
+  background:rgba(255,255,255,0.06);
+
+  backdrop-filter:blur(25px);
+
+  border:1px solid rgba(255,255,255,0.08);
+
+  animation:bubbleIn 0.6s ease;
+
+}
+
+.messageBubble h4{
+
+  margin-bottom:10px;
+
+  opacity:0.6;
+
+}
+
+.messageBubble p{
+
+  line-height:1.5;
+
+}
+
+/* =========================
+MUSIC PLAYER
+========================= */
+
+.musicPlayer{
+
+  position:fixed;
+
+  right:20px;
+
+  bottom:20px;
+
+  width:320px;
+
+  padding:16px;
+
+  border-radius:28px;
+
+  background:rgba(255,255,255,0.06);
+
+  backdrop-filter:blur(25px);
+
+  border:1px solid rgba(255,255,255,0.08);
+
+  display:flex;
+
+  align-items:center;
+
+  gap:14px;
+
+  overflow:hidden;
+
+}
+
+.musicPlayer img{
+
+  width:70px;
+
+  height:70px;
+
+  border-radius:20px;
+
+}
+
+.musicGlow{
+
+  position:absolute;
+
+  inset:0;
+
+  background:
+    radial-gradient(
+      circle,
+      rgba(130,90,255,0.35),
+      transparent 70%
+    );
+
+  animation:pulseGlow 3s infinite;
+
+}
+
+.musicInfo h3{
+
+  font-size:16px;
+
+}
+
+.musicInfo p{
+
+  opacity:0.6;
+
+  font-size:13px;
+
+}
+
+/* =========================
+FLOATING EMOJI
+========================= */
+
+.floatingEmoji{
+
+  position:fixed;
+
+  bottom:80px;
+
+  font-size:30px;
+
+  animation:floatEmoji 3s linear forwards;
+
+  pointer-events:none;
+
+  z-index:9999;
+
+}
+
+/* =========================
+ANIMATION
+========================= */
+
+@keyframes bubbleIn{
+
+  from{
+    opacity:0;
+    transform:translateY(30px);
+  }
+
+  to{
+    opacity:1;
+    transform:translateY(0);
+  }
+
+}
+
+@keyframes pulseGlow{
+
+  0%{
+    transform:scale(1);
+  }
+
+  50%{
+    transform:scale(1.2);
+  }
+
+  100%{
+    transform:scale(1);
+  }
+
+}
+
+@keyframes floatEmoji{
+
+  to{
+
+    transform:
+      translateY(-400px)
+      rotate(20deg);
+
+    opacity:0;
+
+  }
+
+}
+
+@keyframes moveParticles{
+
+  from{
+    transform:translateY(0);
+  }
+
+  to{
+    transform:translateY(-200px);
+  }
+
+}
+
+@keyframes fadeUp{
+
+  from{
+    opacity:0;
+    transform:translateY(30px);
+  }
+
+  to{
+    opacity:1;
+    transform:translateY(0);
+  }
+
+}
+
+/* =========================
+RESPONSIVE
+========================= */
+
+@media(max-width:768px){
+
+  .glassCard{
+    width:92%;
+  }
+
+  .chatContainer{
+
+    width:auto;
+
+    left:10px;
+    right:10px;
+
+  }
+
+  .musicPlayer{
+
+    width:92%;
+
+    right:50%;
+    transform:translateX(50%);
+
+  }
+
+}
